@@ -1,0 +1,8 @@
+[package]
+name = "craft"
+version = "0.1.0"
+about = "A universal build system"
+license = "GPL-3.0-or-later"
+
+[build]
+adapter = "auto"
